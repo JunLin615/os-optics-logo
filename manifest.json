@@ -1,0 +1,709 @@
+{
+  "schema_version": "1.0",
+  "brand": "OS Optics / OpenSci",
+  "mark_id": "06-NEW-4",
+  "mark_name_zh": "双束准直光环（斯涅耳位移圆标）",
+  "mark_name_en": "Collimated Dual-Ray Aperture",
+  "status": "provisional",
+  "repository": "https://github.com/JunLin615/os-optics-logo",
+  "raw_base_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main",
+  "palette": {
+    "pure_black": "#000000",
+    "pure_white": "#FFFFFF",
+    "ink_900": "#0F172A",
+    "dark_bg": "#09090B",
+    "brand_blue_600": "#2F66E6",
+    "brand_blue_500": "#4F86F7"
+  },
+  "total_assets": 73,
+  "assets": [
+    {
+      "path": "mark/svg/os-mark-black.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/svg/os-mark-black.svg",
+      "category": "mark",
+      "format": "svg",
+      "variant": "black",
+      "usage": "Pure black mark on transparent (default light backgrounds, print, docs)"
+    },
+    {
+      "path": "mark/svg/os-mark-white.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/svg/os-mark-white.svg",
+      "category": "mark",
+      "format": "svg",
+      "variant": "white",
+      "usage": "Pure white mark on transparent (dark UI, hero overlays, dark slides)"
+    },
+    {
+      "path": "mark/svg/os-mark-ink.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/svg/os-mark-ink.svg",
+      "category": "mark",
+      "format": "svg",
+      "variant": "ink-900",
+      "usage": "Slate ink #0F172A matching opensci-optics.com typography"
+    },
+    {
+      "path": "mark/svg/os-mark-brand-blue.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/svg/os-mark-brand-blue.svg",
+      "category": "mark",
+      "format": "svg",
+      "variant": "brand-blue",
+      "usage": "Engineering blue #2F66E6 matching opensci-optics.com brand-600"
+    },
+    {
+      "path": "mark/svg/os-mark-currentcolor.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/svg/os-mark-currentcolor.svg",
+      "category": "mark",
+      "format": "svg",
+      "variant": "currentColor",
+      "usage": "CSS currentColor inline SVG for React / Astro / Vue / Tailwind components"
+    },
+    {
+      "path": "mark/svg/os-mark-adaptive.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/svg/os-mark-adaptive.svg",
+      "category": "mark",
+      "format": "svg",
+      "variant": "adaptive-light-dark",
+      "usage": "Auto-switches between dark and light via prefers-color-scheme (ideal for GitHub READMEs)"
+    },
+    {
+      "path": "mark/png/transparent/os-mark-black-64.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-black-64.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "black-transparent-64",
+      "usage": "64px black mark on transparent background",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "path": "mark/png/transparent/os-mark-white-64.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-white-64.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "white-transparent-64",
+      "usage": "64px white mark on transparent background",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "path": "mark/png/transparent/os-mark-black-128.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-black-128.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "black-transparent-128",
+      "usage": "128px black mark on transparent background",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mark/png/transparent/os-mark-white-128.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-white-128.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "white-transparent-128",
+      "usage": "128px white mark on transparent background",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "path": "mark/png/transparent/os-mark-black-256.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-black-256.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "black-transparent-256",
+      "usage": "256px black mark on transparent background",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "mark/png/transparent/os-mark-white-256.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-white-256.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "white-transparent-256",
+      "usage": "256px white mark on transparent background",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "mark/png/transparent/os-mark-black-512.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-black-512.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "black-transparent-512",
+      "usage": "512px black mark on transparent background",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "mark/png/transparent/os-mark-white-512.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-white-512.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "white-transparent-512",
+      "usage": "512px white mark on transparent background",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "mark/png/transparent/os-mark-black-1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-black-1024.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "black-transparent-1024",
+      "usage": "1024px black mark on transparent background",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "mark/png/transparent/os-mark-white-1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-white-1024.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "white-transparent-1024",
+      "usage": "1024px white mark on transparent background",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "mark/png/transparent/os-mark-black-2048.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-black-2048.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "black-transparent-2048",
+      "usage": "2048px black mark on transparent background",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "mark/png/transparent/os-mark-white-2048.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-white-2048.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "white-transparent-2048",
+      "usage": "2048px white mark on transparent background",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "mark/png/transparent/os-mark-brand-blue-256.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-brand-blue-256.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "brand-blue-transparent-256",
+      "usage": "256px engineering blue #2F66E6 mark on transparent background",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "mark/png/transparent/os-mark-brand-blue-512.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-brand-blue-512.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "brand-blue-transparent-512",
+      "usage": "512px engineering blue #2F66E6 mark on transparent background",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "mark/png/transparent/os-mark-brand-blue-1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/transparent/os-mark-brand-blue-1024.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "brand-blue-transparent-1024",
+      "usage": "1024px engineering blue #2F66E6 mark on transparent background",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "mark/png/solid-white/os-mark-on-white-256.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-white/os-mark-on-white-256.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-white-256",
+      "usage": "256px black mark centered on pure white square",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "mark/png/solid-dark/os-mark-on-dark-256.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-dark/os-mark-on-dark-256.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-dark-256",
+      "usage": "256px white mark centered on #09090B dark square",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "mark/png/solid-white/os-mark-on-white-512.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-white/os-mark-on-white-512.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-white-512",
+      "usage": "512px black mark centered on pure white square",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "mark/png/solid-dark/os-mark-on-dark-512.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-dark/os-mark-on-dark-512.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-dark-512",
+      "usage": "512px white mark centered on #09090B dark square",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "mark/png/solid-white/os-mark-on-white-1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-white/os-mark-on-white-1024.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-white-1024",
+      "usage": "1024px black mark centered on pure white square",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "mark/png/solid-dark/os-mark-on-dark-1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-dark/os-mark-on-dark-1024.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-dark-1024",
+      "usage": "1024px white mark centered on #09090B dark square",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "mark/png/solid-white/os-mark-on-white-2048.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-white/os-mark-on-white-2048.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-white-2048",
+      "usage": "2048px black mark centered on pure white square",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "mark/png/solid-dark/os-mark-on-dark-2048.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/mark/png/solid-dark/os-mark-on-dark-2048.png",
+      "category": "mark",
+      "format": "png",
+      "variant": "solid-dark-2048",
+      "usage": "2048px white mark centered on #09090B dark square",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "path": "icons/favicon.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/favicon.svg",
+      "category": "icons",
+      "format": "svg",
+      "variant": "favicon-light",
+      "usage": "Drop-in SVG favicon (light rounded tile)"
+    },
+    {
+      "path": "icons/favicon-dark.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/favicon-dark.svg",
+      "category": "icons",
+      "format": "svg",
+      "variant": "favicon-dark",
+      "usage": "Drop-in SVG favicon (dark rounded tile)"
+    },
+    {
+      "path": "icons/favicon.ico",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/favicon.ico",
+      "category": "icons",
+      "format": "ico",
+      "variant": "multi-res-ico",
+      "usage": "Multi-resolution browser/Windows ICO (16/32/48/64/128/256)"
+    },
+    {
+      "path": "icons/favicon-16x16.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/favicon-16x16.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "icon-16",
+      "usage": "16x16 browser tab favicon PNG",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "path": "icons/favicon-32x32.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/favicon-32x32.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "icon-32",
+      "usage": "32x32 retina browser favicon PNG",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "path": "icons/apple-touch-icon-180x180.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/apple-touch-icon-180x180.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "icon-180",
+      "usage": "180x180 iOS Apple Touch Icon (solid white)",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "path": "icons/icon-192x192.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/icon-192x192.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "icon-192",
+      "usage": "192x192 Android / PWA icon",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "path": "icons/icon-512x512.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/icon-512x512.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "icon-512",
+      "usage": "512x512 PWA / Web Manifest icon",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "icons/app-icon-dark-1024x1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/app-icon-dark-1024x1024.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "app-icon-dark",
+      "usage": "1024x1024 macOS/Windows/Workbench dark squircle app icon",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "icons/app-icon-light-1024x1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/app-icon-light-1024x1024.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "app-icon-light",
+      "usage": "1024x1024 light squircle app icon",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "icons/avatar-light-1024x1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/avatar-light-1024x1024.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "avatar-light",
+      "usage": "1024x1024 light avatar for GitHub / Zhihu / WeChat / Xiaohongshu / X",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "icons/avatar-dark-1024x1024.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/icons/avatar-dark-1024x1024.png",
+      "category": "icons",
+      "format": "png",
+      "variant": "avatar-dark",
+      "usage": "1024x1024 dark avatar for GitHub / X / Discord / developer profiles",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "lockups/svg/os-optics-horizontal-black.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/os-optics-horizontal-black.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "os-optics-horizontal-black",
+      "usage": "Horizontal vector lockup (OS Optics, black)"
+    },
+    {
+      "path": "lockups/svg/os-optics-horizontal-white.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/os-optics-horizontal-white.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "os-optics-horizontal-white",
+      "usage": "Horizontal vector lockup (OS Optics, white)"
+    },
+    {
+      "path": "lockups/svg/os-optics-horizontal-adaptive.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/os-optics-horizontal-adaptive.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "os-optics-horizontal-adaptive",
+      "usage": "Horizontal vector lockup (OS Optics, adaptive)"
+    },
+    {
+      "path": "lockups/svg/os-optics-stacked-black.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/os-optics-stacked-black.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "os-optics-stacked-black",
+      "usage": "Stacked vertical vector lockup (OS Optics, black)"
+    },
+    {
+      "path": "lockups/svg/os-optics-stacked-white.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/os-optics-stacked-white.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "os-optics-stacked-white",
+      "usage": "Stacked vertical vector lockup (OS Optics, white)"
+    },
+    {
+      "path": "lockups/svg/opensci-horizontal-black.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/opensci-horizontal-black.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "opensci-horizontal-black",
+      "usage": "Horizontal vector lockup (OpenSci, black)"
+    },
+    {
+      "path": "lockups/svg/opensci-horizontal-white.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/opensci-horizontal-white.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "opensci-horizontal-white",
+      "usage": "Horizontal vector lockup (OpenSci, white)"
+    },
+    {
+      "path": "lockups/svg/opensci-horizontal-adaptive.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/opensci-horizontal-adaptive.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "opensci-horizontal-adaptive",
+      "usage": "Horizontal vector lockup (OpenSci, adaptive)"
+    },
+    {
+      "path": "lockups/svg/opensci-stacked-black.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/opensci-stacked-black.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "opensci-stacked-black",
+      "usage": "Stacked vertical vector lockup (OpenSci, black)"
+    },
+    {
+      "path": "lockups/svg/opensci-stacked-white.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/svg/opensci-stacked-white.svg",
+      "category": "lockups",
+      "format": "svg",
+      "variant": "opensci-stacked-white",
+      "usage": "Stacked vertical vector lockup (OpenSci, white)"
+    },
+    {
+      "path": "lockups/png/os-optics-horizontal-black-transparent-2400w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/os-optics-horizontal-black-transparent-2400w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "os-optics-horizontal-black",
+      "usage": "2400px-wide horizontal transparent PNG lockup (OS Optics, black)",
+      "width": 2400,
+      "height": 748
+    },
+    {
+      "path": "lockups/png/os-optics-stacked-black-transparent-1600w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/os-optics-stacked-black-transparent-1600w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "os-optics-stacked-black",
+      "usage": "1600px-wide stacked transparent PNG lockup (OS Optics, black)",
+      "width": 1600,
+      "height": 1320
+    },
+    {
+      "path": "lockups/png/os-optics-horizontal-white-transparent-2400w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/os-optics-horizontal-white-transparent-2400w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "os-optics-horizontal-white",
+      "usage": "2400px-wide horizontal transparent PNG lockup (OS Optics, white)",
+      "width": 2400,
+      "height": 748
+    },
+    {
+      "path": "lockups/png/os-optics-stacked-white-transparent-1600w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/os-optics-stacked-white-transparent-1600w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "os-optics-stacked-white",
+      "usage": "1600px-wide stacked transparent PNG lockup (OS Optics, white)",
+      "width": 1600,
+      "height": 1320
+    },
+    {
+      "path": "lockups/png/opensci-horizontal-black-transparent-2400w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/opensci-horizontal-black-transparent-2400w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "opensci-horizontal-black",
+      "usage": "2400px-wide horizontal transparent PNG lockup (OpenSci, black)",
+      "width": 2400,
+      "height": 830
+    },
+    {
+      "path": "lockups/png/opensci-stacked-black-transparent-1600w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/opensci-stacked-black-transparent-1600w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "opensci-stacked-black",
+      "usage": "1600px-wide stacked transparent PNG lockup (OpenSci, black)",
+      "width": 1600,
+      "height": 1320
+    },
+    {
+      "path": "lockups/png/opensci-horizontal-white-transparent-2400w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/opensci-horizontal-white-transparent-2400w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "opensci-horizontal-white",
+      "usage": "2400px-wide horizontal transparent PNG lockup (OpenSci, white)",
+      "width": 2400,
+      "height": 830
+    },
+    {
+      "path": "lockups/png/opensci-stacked-white-transparent-1600w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/opensci-stacked-white-transparent-1600w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "opensci-stacked-white",
+      "usage": "1600px-wide stacked transparent PNG lockup (OpenSci, white)",
+      "width": 1600,
+      "height": 1320
+    },
+    {
+      "path": "lockups/png/kaifang-guangxue-horizontal-black-transparent-2400w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/kaifang-guangxue-horizontal-black-transparent-2400w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "kaifang-guangxue-horizontal-black",
+      "usage": "2400px-wide horizontal transparent PNG lockup (开放光学, black)",
+      "width": 2400,
+      "height": 859
+    },
+    {
+      "path": "lockups/png/kaifang-guangxue-stacked-black-transparent-1600w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/kaifang-guangxue-stacked-black-transparent-1600w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "kaifang-guangxue-stacked-black",
+      "usage": "1600px-wide stacked transparent PNG lockup (开放光学, black)",
+      "width": 1600,
+      "height": 1320
+    },
+    {
+      "path": "lockups/png/kaifang-guangxue-horizontal-white-transparent-2400w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/kaifang-guangxue-horizontal-white-transparent-2400w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "kaifang-guangxue-horizontal-white",
+      "usage": "2400px-wide horizontal transparent PNG lockup (开放光学, white)",
+      "width": 2400,
+      "height": 859
+    },
+    {
+      "path": "lockups/png/kaifang-guangxue-stacked-white-transparent-1600w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/lockups/png/kaifang-guangxue-stacked-white-transparent-1600w.png",
+      "category": "lockups",
+      "format": "png",
+      "variant": "kaifang-guangxue-stacked-white",
+      "usage": "1600px-wide stacked transparent PNG lockup (开放光学, white)",
+      "width": 1600,
+      "height": 1320
+    },
+    {
+      "path": "social/github-social-preview-1280x640-light.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/social/github-social-preview-1280x640-light.png",
+      "category": "social",
+      "format": "png",
+      "variant": "github-preview-light",
+      "usage": "GitHub repository Social Preview card (1280x640, light)",
+      "width": 1280,
+      "height": 640
+    },
+    {
+      "path": "social/github-social-preview-1280x640-dark.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/social/github-social-preview-1280x640-dark.png",
+      "category": "social",
+      "format": "png",
+      "variant": "github-preview-dark",
+      "usage": "GitHub repository Social Preview card (1280x640, dark)",
+      "width": 1280,
+      "height": 640
+    },
+    {
+      "path": "social/og-banner-1200x630-light.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/social/og-banner-1200x630-light.png",
+      "category": "social",
+      "format": "png",
+      "variant": "og-light",
+      "usage": "Open Graph / X / link share banner (1200x630, light)",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "path": "social/og-banner-1200x630-dark.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/social/og-banner-1200x630-dark.png",
+      "category": "social",
+      "format": "png",
+      "variant": "og-dark",
+      "usage": "Open Graph / X / link share banner (1200x630, dark)",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "path": "social/watermark-light-bg-1024w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/social/watermark-light-bg-1024w.png",
+      "category": "social",
+      "format": "png",
+      "variant": "watermark-light-bg",
+      "usage": "Semi-transparent corner watermark for light plots/figures/renders",
+      "width": 1024,
+      "height": 319
+    },
+    {
+      "path": "social/watermark-dark-bg-1024w.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/social/watermark-dark-bg-1024w.png",
+      "category": "social",
+      "format": "png",
+      "variant": "watermark-dark-bg",
+      "usage": "Semi-transparent corner watermark for dark plots/figures/renders",
+      "width": 1024,
+      "height": 319
+    },
+    {
+      "path": "hardware/os-mark-laser-etch-fill.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/hardware/os-mark-laser-etch-fill.svg",
+      "category": "hardware",
+      "format": "svg",
+      "variant": "laser-etch-fill",
+      "usage": "Transform-free flattened filled vector SVG for anodized aluminum laser marking / silkscreen"
+    },
+    {
+      "path": "hardware/os-mark-laser-etch-outline.svg",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/hardware/os-mark-laser-etch-outline.svg",
+      "category": "hardware",
+      "format": "svg",
+      "variant": "laser-etch-outline",
+      "usage": "Transform-free hairline contour SVG for CNC / laser engraver / CAD import"
+    },
+    {
+      "path": "hardware/os-mark-trademark-300dpi-2000px.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/hardware/os-mark-trademark-300dpi-2000px.png",
+      "category": "hardware",
+      "format": "png",
+      "variant": "trademark-mark-300dpi",
+      "usage": "300-DPI pure black on pure white mark for CNIPA Class 9/42 trademark search & filing",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "path": "hardware/os-optics-trademark-combo-300dpi.png",
+      "raw_url": "https://raw.githubusercontent.com/JunLin615/os-optics-logo/main/hardware/os-optics-trademark-combo-300dpi.png",
+      "category": "hardware",
+      "format": "png",
+      "variant": "trademark-combo-300dpi",
+      "usage": "300-DPI mark + OS Optics wordmark combo for Class 9/42 trademark filing",
+      "width": 2400,
+      "height": 1000
+    }
+  ]
+}

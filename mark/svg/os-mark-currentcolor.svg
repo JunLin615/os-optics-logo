@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="OS Optics">
+  <title>OS Optics</title>
+  <g fill="currentColor">
+    <path d="M 87.957 34.5 A 41 41 0 0 0 12.043 34.5 L 22.004 34.5 A 32 32 0 0 1 77.996 34.5 Z"/>
+    <path d="M 12.043 65.5 A 41 41 0 0 0 87.957 65.5 L 77.996 65.5 A 32 32 0 0 1 22.004 65.5 Z"/>
+    <path d="M 10 40.25 H 62 V 47.75 H 10 Z"/>
+    <path d="M 38 52.25 H 90 V 59.75 H 38 Z"/>
+  </g>
+</svg>

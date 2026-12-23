@@ -11,9 +11,9 @@ Run these from the repository root, in a POSIX shell (Git Bash on Windows).
 **1. Regenerate** (needs `Pillow`): `python scripts/build_assets.py`
 
 - The wordmark PNGs, banners and watermarks use Microsoft YaHei, Segoe UI and Consolas from `C:\Windows\Fonts`.
-  Without those fonts the script stops with `OSError: cannot open resource`, after it has rewritten the `mark/` and
-  `icons/` files but before the lockup PNGs, `social/`, `hardware/` and `manifest.json`. Discard that partial output
-  with `git restore mark icons lockups`, and regenerate on Windows. Do not substitute other fonts.
+  Without those fonts the script stops with `OSError: cannot open resource`, after it has rewritten `mark/`, `icons/`
+  and `lockups/svg/` but before the lockup PNGs, `social/`, `hardware/` and `manifest.json`. Discard that partial
+  output with `git restore mark icons lockups`, and regenerate on Windows. Do not substitute other fonts.
 - Another Pillow version can compress a PNG differently, so `git diff` lists files whose image did not change. This
   prints the images whose pixels did change. Commit only the files you meant to change.
 

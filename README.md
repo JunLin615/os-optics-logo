@@ -94,3 +94,5 @@
 ```bash
 python scripts/build_assets.py
 ```
+
+修改素材前请先阅读 / Before changing assets, read [CONTRIBUTING.md](CONTRIBUTING.md)（本地检查与 CI 约定 / local checks and CI policy）。

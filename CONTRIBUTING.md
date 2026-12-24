@@ -4,6 +4,8 @@ This repository holds static brand assets and the script that generates them. Ch
 layout in [`scripts/build_assets.py`](scripts/build_assets.py), not in a generated file. `manifest.json` is
 generated too.
 
+Owner-authorized Developers can [manage issues within their assignment](AGENTS.md#github-issues) without further approval.
+
 ## Check an asset change
 
 Run these from the repository root, in a POSIX shell (Git Bash on Windows).

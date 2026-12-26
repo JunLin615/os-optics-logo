@@ -4,11 +4,13 @@ This repository holds static brand assets and the script that generates them. Ch
 layout in [`scripts/build_assets.py`](scripts/build_assets.py), not in a generated file. `manifest.json` is
 generated too.
 
-Owner-authorized Developers can [manage issues within their assignment](AGENTS.md#github-issues) without further approval.
+Owner-authorized Developers can [decide architecture and technical versions](AGENTS.md#developer-authority)
+and [manage issues within their assignment](AGENTS.md#github-issues) without further approval.
+Release numbering and publication require separate authorization.
 
 ## Check an asset change
 
-Run these from the repository root, in a POSIX shell (Git Bash on Windows).
+Choose useful checks for the change. Run them from the repository root in a POSIX shell (Git Bash on Windows).
 
 **1. Regenerate** (needs `Pillow`): `python scripts/build_assets.py`
 

@@ -11,6 +11,8 @@ Release numbering and publication require separate authorization.
 ## Check an asset change
 
 Choose useful checks for the change. Run them from the repository root in a POSIX shell (Git Bash on Windows).
+If Windows provides only the Python launcher, replace `python` with `py -3` in each command.
+Use an interpreter with Pillow installed for regeneration and pixel comparison.
 
 **1. Regenerate** (needs `Pillow`): `python scripts/build_assets.py`
 
@@ -19,16 +21,23 @@ Choose useful checks for the change. Run them from the repository root in a POSI
   and `lockups/svg/` but before the lockup PNGs, `social/`, `hardware/` and `manifest.json`. Discard that partial
   output with `git restore mark icons lockups`, and regenerate on Windows. Do not substitute other fonts.
 - Another Pillow version can compress a PNG differently, so `git diff` lists files whose image did not change. This
-  prints the images whose pixels did change. Commit only the files you meant to change.
+  compares decoded pixels, including every size of the favicon. A missing or added size counts as a change. Commit only the files you meant to change.
 
 ```bash
 python - <<'EOF'
 import io, subprocess
 from PIL import Image
 git = lambda *a: subprocess.run(["git", *a], capture_output=True, check=True).stdout
+
+def pixels(source):
+    with Image.open(source) as image:
+        if image.format == "ICO":
+            return {size: image.ico.getimage(size).convert("RGBA").tobytes()
+                    for size in image.ico.sizes()}
+        return {image.size: image.convert("RGBA").tobytes()}
+
 for p in git("diff", "--name-only", "--diff-filter=M", "HEAD", "--", "*.png", "*.ico").decode().splitlines():
-    old, new = (Image.open(f).convert("RGBA") for f in (io.BytesIO(git("show", f"HEAD:{p}")), p))
-    if old.size != new.size or old.tobytes() != new.tobytes():
+    if pixels(io.BytesIO(git("show", f"HEAD:{p}"))) != pixels(p):
         print("changed:", p)
 EOF
 ```

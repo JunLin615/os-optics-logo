@@ -23,7 +23,7 @@
 
 - **当前状态**：暂定方案 `#06`（代号 `NEW-4` · **双束准直光环 / Collimated Dual-Ray Aperture**）。
 - **核心构造**：上下对称开放圆弧构筑光学光阑，中央两条水平错位准直光束交错推进——隐喻光学物理中的**斯涅耳横向光束位移**与**开源软件设计 → 真实硬件交付**的两段精密接力闭环。
-- **工程特性**：全部 SVG 均已展平（零 `<g transform>` 嵌套），纯单色几何矢量，支持 `16px` Favicon、浅/暗色模式自适应、以及黑色阳极氧化铝光机件单色激光镭雕。
+- **工程特性**：`mark/` 与 `hardware/` 下的 SVG 均已展平。Favicon 和组合标志 SVG 使用 `transform` 定位图形。单色几何矢量支持 `16px` Favicon、浅/暗色模式自适应、以及黑色阳极氧化铝光机件单色激光镭雕。
 
 ---
 
@@ -92,7 +92,7 @@
 所有资产均由 [`scripts/build_assets.py`](scripts/build_assets.py) 确定性生成（依赖 `Pillow`）：
 
 ```bash
-python scripts/build_assets.py
+python scripts/build_assets.py  # Windows 仅有 py 启动器时用 py -3 scripts/build_assets.py
 ```
 
 修改素材前请先阅读 / Before changing assets, read [CONTRIBUTING.md](CONTRIBUTING.md)（本地检查与 CI 约定 / local checks and CI policy）。
